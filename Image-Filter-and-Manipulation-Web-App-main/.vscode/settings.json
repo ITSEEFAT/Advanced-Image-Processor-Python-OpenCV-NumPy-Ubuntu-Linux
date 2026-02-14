@@ -1,0 +1,26 @@
+{
+    "cSpell.words": [
+        "Binarize",
+        "Cartoonify",
+        "clahe",
+        "enctype",
+        "frombuffer",
+        "Grayscale",
+        "imdecode",
+        "imencode",
+        "IMREAD",
+        "IMWRITE",
+        "jsonify",
+        "limg",
+        "mousedown",
+        "mousemove",
+        "mouseup",
+        "ndarray",
+        "newaxis",
+        "nparr",
+        "numpy",
+        "ogrid",
+        "thresholded",
+        "thresholding"
+    ]
+}
